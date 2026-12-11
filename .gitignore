@@ -1,0 +1,17 @@
+# Secrets — do not commit API keys
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Generated outputs
+outputs/

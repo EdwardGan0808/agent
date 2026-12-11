@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "task": "Calculate 25 * 12."
+  },
+  {
+    "id": 2,
+    "task": "Tell me the current time."
+  },
+  {
+    "id": 3,
+    "task": "Calculate 67 * 83 and tell me the current time."
+  },
+  {
+    "id": 4,
+    "task": "Search the web for LangGraph and summarize what it is."
+  },
+  {
+    "id": 5,
+    "task": "Write a short note about AI agents to output/test.md."
+  },
+  {
+    "id": 6,
+    "task": "Read output/test.md and summarize it."
+  },
+  {
+    "id": 7,
+    "task": "Search the web for LangGraph and AutoGen and compare them."
+  }
+]
