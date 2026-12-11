@@ -15,3 +15,10 @@ __pycache__/
 
 # Generated outputs
 outputs/
+
+!.env.example
+.venv/
+logs/
+index/
+src/output/*
+!src/output/.gitkeep

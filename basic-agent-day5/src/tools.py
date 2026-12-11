@@ -3,6 +3,9 @@ from pathlib import Path
 import os
 
 from tavily import TavilyClient
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 tavily_client = TavilyClient(
     api_key=os.getenv("TAVILY_API_KEY")
